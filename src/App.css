@@ -1,0 +1,110 @@
+.loding{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 100;
+  color: #1e293b;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: #f4f7fc;
+  font-family: Arial, sans-serif;
+}
+
+.main-container {
+  padding: 40px;
+}
+
+.cards-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 25px;
+}
+
+.user-card {
+  background: #fff;
+  border-radius: 15px;
+  padding: 22px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+  transition: 0.3s ease;
+  border-top: 5px solid #2563eb;
+}
+
+.user-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+
+.card-header {
+  margin-bottom: 18px;
+}
+
+.card-header h2 {
+  color: #1e293b;
+  margin-bottom: 5px;
+}
+
+.card-header span {
+  color: #64748b;
+  font-size: 14px;
+}
+
+.card-body {
+  margin-bottom: 18px;
+}
+
+.card-body p {
+  margin-bottom: 10px;
+  color: #334155;
+}
+
+.company-section,
+.address-section {
+  background: #f8fafc;
+  padding: 12px;
+  border-radius: 10px;
+  margin-top: 12px;
+}
+
+.company-section h4,
+.address-section h4 {
+  color: #2563eb;
+  margin-bottom: 8px;
+}
+
+.company-section small {
+  display: block;
+  margin-top: 5px;
+  color: #64748b;
+  font-style: italic;
+}
+
+.loader-container {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 15px;
+}
+
+.loader {
+  width: 50px;
+  height: 50px;
+  border: 5px solid #ddd;
+  border-top: 5px solid #2563eb;
+  border-radius: 50%;
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  100% {
+    transform: rotate(360deg);
+  }
+}
